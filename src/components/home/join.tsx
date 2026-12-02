@@ -91,6 +91,9 @@ export function Footer() {
             aria-label="Footer"
             className="flex flex-wrap items-center gap-x-5 gap-y-2"
           >
+            <Link href="/reviews" className="hover:text-white">
+              Reviews
+            </Link>
             <Link href="/privacy" className="hover:text-white">
               Privacy
             </Link>

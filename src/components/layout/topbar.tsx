@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/#for-you", label: "For you" },
   { href: "/#for-brands", label: "For brands" },
   { href: "/#questions", label: "Questions" },
+  { href: "/reviews", label: "Reviews" },
 ];
 
 export default function Topbar() {
